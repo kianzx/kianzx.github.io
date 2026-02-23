@@ -1,0 +1,674 @@
+@import url('https://fonts.googleapis.com/css?family=Montserrat');
+
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    width: 100%;
+    background-color: #ADEBB3;
+    position: fixed;
+    top: 0;
+    z-index: 999;
+}
+
+
+.header li, a {
+    font-family: "Montserrat", sans-serif;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    
+}
+
+
+
+.logo{
+    cursor: pointer;
+    font-family: "Montserrat", sans-serif;
+    font-size: large;
+    color: white;
+}
+
+.navlinks li{
+    display: inline-block;
+}
+
+.navlinks li a {
+    padding: 6px 20px;
+    border-radius: 15px;
+    display: inline-block;
+}
+
+.navlinks li a:hover{
+    background-color: #D6F5DE;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+}
+
+
+
+.welcome {
+    justify-content: center;
+    background: linear-gradient(135deg, #ffffff, #f2f2f2);
+
+}
+
+
+.welcome h1{
+    text-align: center;
+    padding: 1%;
+    font-size: 3rem;
+}
+
+.welcome p:nth-of-type(1){
+    text-align: center;
+    padding: 0.2%;
+    font-size: large;
+    color: gray;
+}
+
+.welcome p:nth-of-type(2){
+    text-align: center;
+    padding: 1%;
+    font: medium;
+    color: gray;
+    
+}
+
+
+.logos {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    padding-top: 5%;
+}
+
+.welcome ul.logos{
+    text-align: center;
+    letter-spacing: 3%;
+    gap: 2%;
+}
+
+.welcome li{
+     display: inline-block;
+}
+
+.button_container {
+    display: flex;
+    justify-content: center; 
+
+}
+
+.button {
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 12px 30px;
+    background-color: #ADEBB3;
+    font-family: "Montserrat", sans-serif;
+    color: white;
+    font-weight: bold;
+    border: #ADEBB3;
+}
+
+
+.card-section {
+    display: flex;
+    justify-content: center;  
+    gap: 20px;               
+    flex-wrap: wrap;           
+    margin-top: 40px;
+    padding: 20px 15px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px 20px;
+    width: 250px;             
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.card-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #ADEBB3;           
+}
+
+.card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: green;
+}
+
+.interactive_system{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+.interactive_system p{
+    text-align: center;
+    font-size: large;
+    color: gray;
+    padding: 3%;
+}
+
+.interactive_system p:nth-of-type(2){
+    text-align: center;
+    font-size: small;
+    color: gray;
+    padding: 0.2%;
+}
+
+.video_border {
+    padding: 8px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #7FDBFF, #7FFF9E);
+    display: inline-block;
+}
+
+/*hormonet*/
+
+.hormones{
+    background: linear-gradient(-135deg, #d1d5db, #ffffff);
+    justify-content: center;
+    align-items: center;
+    display: grid;
+    text-align: center;
+    padding: 2% ;
+     overflow: visible;
+}
+
+.hormones > p:nth-of-type(1){
+    color: black;
+    font-family: "Montserrat",sans-serif;
+    font-size: 2rem;
+    padding: 1.5%;
+}
+
+.hormones > p:nth-of-type(2){
+    color: gray;
+    font-size: 1rem;
+    font: bold;
+    padding-bottom: 1%;
+}
+
+
+.hormonecardcontainer{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 2%;
+    gap: 20px;
+    overflow: visible;
+
+}
+
+
+.card2 {
+    width: 400px;
+    height: 280px;
+    perspective: 1000px;
+    cursor: pointer;
+    font-family: "Montserrat",sans-serif; 
+    
+
+     transition:
+        transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform;
+    background: transparent;
+}
+
+.card2:hover {
+    transform: translateY(-12px) scale(1.05);
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.2);
+}
+
+.card2 h3,p{
+    font-family: "Montserrat",sans-serif;
+    color: black;
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+
+}
+
+
+.card2.flipped .card-inner {
+    transform: rotateY(-180deg);
+}
+
+/* front n back sides */
+.card-front{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    backface-visibility: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 15px;
+    color: #fff;
+    font-size: 14px;
+    text-align: center;
+    
+}
+
+.card-back {
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    backface-visibility: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    color: #fff;
+    font-size: 14px;
+    gap: 12px;
+   
+}
+
+.card-back ul {
+    list-style-type: disc; /* solid circles */
+    padding-left: 20px; /* indent */
+}
+
+.card-back ul li::marker{
+    color: aqua; /* make bullets green */
+}
+
+.card-front {
+    justify-content: flex-start;
+    padding: 15%;
+}
+
+.card-front img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 15px;
+}
+
+.card-back {
+    background: #fff;
+    color: #333;
+    transform: rotateY(180deg);
+    text-align: left;
+    padding: 10px;
+}
+
+.card-back h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.card-back hr {
+    border: 0;
+    border-top: 1px solid #ccc;
+    margin: 10px 0;
+}
+
+/* Sample gradients for front cards */
+.card-front,
+.card-back {
+    background-color: #ffffff;
+}
+
+.tip {
+    background-color: #a8e6cf; /* mint green */
+    border-radius: 12px;       /* rounded corners */
+    padding: 15px 20px;        /* space inside */
+    width: 500px;
+    height: 150px;         /* not too wide */
+    color: #033d2e;            /* dark green text for contrast */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* subtle shadow */
+    font-family: "Montserrat", sans-serif;
+    margin: 10px auto; /* <-- centers horizontally */
+}
+
+.tip h4 {
+    margin: 0 0 5px 0;
+    font-size: 1.1rem;
+     font-family: "Montserrat", sans-serif;
+}
+
+.tip p {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.4;
+    font-family: "Montserrat", sans-serif;
+}
+
+.sleep-section {
+  text-align: center;
+  padding: 80px 20px;
+  background: #ffffff;
+  font-family: "Montserrat", sans-serif;
+}
+
+.sleep-section h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #5f7c6b;
+  margin-bottom: 50px;
+}
+
+.sleep-card {
+  max-width: 1100px;
+  margin: auto;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 40px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+}
+
+.sleep-left {
+  text-align: left;
+}
+
+.badge {
+  display: inline-block;
+  background: #e6f7ee;
+  color: #1f9d55;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  margin-bottom: 20px;
+}
+
+.sleep-left h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.sleep-left p {
+  color: #4b6356;
+  line-height: 1.6;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.features li {
+  padding-left: 28px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.features li::before {
+  content: "●";
+  color: #2ecc71;
+  position: absolute;
+  left: 0;
+}
+
+/* RIGHT */
+.sleep-right {
+  background: #f2fbf5;
+  border-radius: 18px;
+  padding: 30px;
+  text-align: center;
+}
+
+.clock {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.sleep-right h3 {
+  margin-bottom: 20px;
+}
+
+.cycle {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.row {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px 18px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+}
+
+.low { color: #999; }
+.rise { color: #27ae60; }
+.peak { color: #16a085; }
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .sleep-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/*melatonin 2nd part*/
+
+.light-section {
+  padding: 80px 20px;
+  font-family: "Montserrat", sans-serif;
+  text-align: center;
+}
+
+.light-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.light-toggle {
+  display: inline-flex;
+  background: #f2f5f3;
+  border-radius: 12px;
+  padding: 6px;
+  margin-bottom: 40px;
+}
+
+.tab-btn {
+  border: none;
+  padding: 10px 24px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  background: transparent;
+}
+
+.tab-btn.active {
+  background: #ff7a18;
+  color: white;
+}
+
+.tab-btn[data-tab="blue"].active {
+  background: #3b82f6;
+}
+
+.light-content {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.tab-content {
+  display: none;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 30px;
+}
+
+.tab-content.active {
+  display: grid;
+}
+
+/* LEFT CARD */
+.left-card {
+  padding: 30px;
+  border-radius: 20px;
+  text-align: left;
+}
+
+.left-card.orange {
+  background: linear-gradient(135deg, #fff1e6, #fff8f1);
+}
+
+.left-card.blue {
+  background: linear-gradient(135deg, #eef5ff, #f7fbff);
+}
+
+.icon {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.left-card h3 {
+  margin-bottom: 10px;
+}
+
+.left-card h4 {
+  margin-top: 20px;
+}
+
+.left-card ul {
+  padding-left: 18px;
+}
+
+/* RIGHT CARD */
+.right-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px;
+  text-align: left;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+.tip-box {
+  background: #f3f7f5;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+
+.tip-box p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .tab-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.body-container { position: relative; max-width: 900px; margin: 0 auto; }
+
+.organ {
+    position: absolute;
+    width: 60px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+.organ:hover { transform: scale(1.2); }
+
+.line {
+    position: absolute;
+    height: 2px;
+    background-color: #ADEBB3;
+    transform-origin: 0 0;
+    width: 0;
+}
+
+.info-box {
+    position: absolute;
+    background: #fff;
+    border-radius: 12px;
+    padding: 12px 16px;
+    width: 200px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    font-size: 0.9rem;
+    color: #333;
+}
+
+
+.footer {
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.footer p {
+    padding: 10px;
+    color: black;
+}
+
+
+
+/*background: linear-gradient(to right, #98FF98, #00FFFF);*/
+.tip2 {
+    background: linear-gradient(135deg, #c8f7d4, #a0f0ea);
+    border-radius: 12px;       
+    padding: 15px 20px;        
+    width: 400px;
+    max-width: 400px;
+    height: 100px;                  
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+    font-family: "Montserrat", sans-serif;
+    margin: 10px auto; 
+}
